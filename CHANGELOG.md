@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.3](https://github.com/hairyhenderson/obsidian-tasks-mcp/compare/v0.1.2...v0.1.3) (2026-12-11)
+
+
+### Bug Fixes
+
+* **gomod:** update module github.com/modelcontextprotocol/go-sdk to v1.9.0 ([#83](https://github.com/hairyhenderson/obsidian-tasks-mcp/issues/83)) ([52d8eab](https://github.com/hairyhenderson/obsidian-tasks-mcp/commit/52d8eabb6a7abebab8f9828df9480a01fbd27e36))
+
 ## [0.1.2](https://github.com/hairyhenderson/obsidian-tasks-mcp/compare/v0.1.1...v0.1.2) (2026-11-25)
 
 
